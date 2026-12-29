@@ -1,0 +1,6 @@
+# Zugangsdaten und Daten des Vereins gehören nie ins Repository
+config.php
+sicherungen/
+*.sql.gz
+*.log
+*.zip
