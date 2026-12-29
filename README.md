@@ -53,3 +53,7 @@ Der Code, die Tests und diese Doku sind in Zusammenarbeit mit **Claude**, dem KI
 
 Dies ist ein privates Projekt. Es steht in keiner Verbindung zu Anthropic oder zum Projekt ep-3 Bookingsystem.
 Verwendete fremde Bestandteile: [THIRD-PARTY.md](THIRD-PARTY.md)
+
+## Lizenz
+
+[MIT](LICENSE) © 2026 NaitsabesE. Nutzen, ändern und weitergeben ist erlaubt, solange der Lizenztext dabei bleibt. Ohne Gewähr.
